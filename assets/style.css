@@ -3,7 +3,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  outline: 2px solid red;
+  /* outline: 2px solid red; */
 }
 
 @font-face {
@@ -18,6 +18,48 @@
   font-weight: bold;
 }
 
+#card-info p {
+  padding: 10vh 0 5vh 2rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  max-width: 50%;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  max-width: 50%;
+  gap: 2rem;
+  padding: 1rem 1rem 1rem 2rem;
+}
+
+input {
+  height: 2rem;
+  font-size: 1rem;
+  padding-left: 10px;
+}
+
+input:focus {
+  border-color: blue;
+}
+
+input[type="password"]:invalid{
+  border-color: red;
+}
+
+.form-group {
+  flex: 1 1 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 1rem;
+}
+
+.input-card {
+  box-shadow: rgba(58, 58, 58, 0.15) 7px 7px 5px;
+}
+
 .container {
   display: flex;
 }
@@ -29,14 +71,41 @@
   height: 100vh;
 }
 
+.create-login {
+  padding: 3rem 1rem 1rem 2rem;
+}
+
 .card {
   flex: 1;
+}
+
+.form-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 1rem 1rem 1rem 2rem;
 }
 
 .side-image {
   position: relative;
   min-height: 100vh;
   width: 33.33vw;
+}
+
+.btn {
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-radius: 20px;
+  color: white;
+  background-color: #596D48;
+  padding: 1rem 2rem;
+}
+
+.create-login p {
+  margin-top: 2rem;
+}
+
+#card-info {
+  background-color: rgb(242, 242, 242);
 }
 
 #logo-container {
@@ -56,7 +125,7 @@
   font-family: "Norse";
   font-weight: bold;
   filter: brightness(0) invert(1);
-  font-size: 9rem;
+  font-size: clamp(2rem, 8vw, 9rem);;
 }
 
 #background-image {
